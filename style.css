@@ -1,0 +1,149 @@
+@import url("https://fonts.googleapis.com/css2/family=Patrick+Hand&display=swap");
+*,
+html,
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior:smooth;
+}
+
+body {
+  font-family: "Patrick Hand", cursive;
+  background-color: #f4f4f4;
+}
+
+section {
+  height: 100vh;
+}
+.container {
+  width: 100%;
+  height: 100%;
+  background-color: wheat;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.red {
+  background-color: #2c3e50;
+}
+
+.blue {
+  background-color: #e67e22;
+}
+
+h1 {
+  text-align: center;
+  font-size: 5em;
+  color: #2c3e50;
+}
+
+.navwrapper {
+  width: 100%;
+  height: 80px;
+  background-color: #2c3e50;
+}
+
+.contentwrapper {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+
+}
+
+.navigation {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  height: 100%;
+}
+
+.nav {
+  list-style-type: none;
+  padding: 20px;
+  margin: 5px;
+  cursor: pointer;
+}
+.nav:hover {
+  background-color: #e67e22;
+  border-radius: 10px;
+  transition: all ease-in-out 0.2s;
+}
+
+.nav:hover > a {
+  color: black;
+}
+
+a {
+  color: white;
+  font-size: 1.2em;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.home-content {
+  position: relative;
+}
+
+.home-image img {
+  width: 250px;
+  height: auto;
+  border-radius: 10px;
+}
+.home-text {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  max-width: 300px;
+  text-align: right;
+}
+
+.home-text h1 {
+  color: black;
+  font-size: 50px;
+  line-height: 50px;
+}
+
+.home-text {
+  font-size: 1.3em;
+  line-height: 1.5;
+}
+
+.box1 {
+  border: 1px solid white;
+  background-color: white;
+  margin: 35px;
+  padding: 20px;
+  height: 250px;
+  position: absolute;
+  text-align: start;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.box1 h2 {
+  margin: 0 0 10px 0;
+  text-align: left;
+}
+.box1 p {
+  height: 100vh;
+}
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  gap: 8px;
+  color: white;
+  background-color: #e1306c;
+  padding: 10px 15px;
+  text-decoration: none;
+  transition: all 0.3 ease;
+}
+.social-links i {
+  font-size: 20px; /* ukuran icon */
+}
