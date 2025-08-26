@@ -1,0 +1,18 @@
+Daftar Branch:
+  fitur-kontak
+* master
+
+Daftar Commit:
+7ae7e49 Tambahkan konfigurasi .gitignore
+18b37e1 Revert "Tambah file contact,htmldi master"
+4dc2d24 Selesaikan konflik pada contact.html
+ea12950 Tambah file contact,htmldi master
+f8d0143 Tambah file contact.html di master
+4e5f4ff Tambah file contact.htmldi fitur-kontak
+f6b0458 Menamhkan halaman kontak
+b340a34 commit pertama
+*.log
+
+Daftar Remote Repository:
+origin	git@github.com:fairuuz013/ubuntu.git (fetch)
+origin	git@github.com:fairuuz013/ubuntu.git (push)
